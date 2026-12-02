@@ -202,3 +202,53 @@ nav.logo-sub a[aria-current="page"] { color: var(--accent); }
 @media (max-width: 700px) {
   .hero-media img.kids-hero { object-position: 32% center; }
 }
+
+/* ---------- Kinderbuchseite in Pink (passend zum Cover) ---------- */
+body.kids {
+  --bg: #fbe5f1;
+  --bg-2: #f5cfe5;
+  --bg-3: #fff3f9;
+  --text: #3d1440;
+  --muted: #84567f;
+  --line: rgba(61, 20, 64, .16);
+  --accent: #c2287f;
+  --accent-dark: #9c1f66;
+  --plum: #3d1440;
+  background: var(--bg);
+  color: var(--text);
+}
+body.kids .site-header { color: #fff8fc; background: linear-gradient(to bottom, rgba(61,20,64,.75), rgba(61,20,64,0)); }
+body.kids .site-header.scrolled { background: rgba(61, 20, 64, .95); box-shadow: none; }
+body.kids .site-header .header-tag, body.kids nav.logo-sub a { color: #f3d3ea; }
+body.kids nav.logo-sub a[aria-current="page"], body.kids .logo-word span { color: #ffb3dd; }
+body.kids .menu-toggle, body.kids .menu-close { color: #fff8fc; }
+body.kids .menu { background: rgba(61, 20, 64, .97); color: #fff8fc; }
+body.kids .menu a:hover, body.kids .menu a:focus-visible { color: #ffb3dd; }
+body.kids .menu .menu-switch { border-color: rgba(255,255,255,.2); }
+body.kids .menu .menu-switch a { color: #f3d3ea; }
+body.kids .hero { color: #fff8fc; }
+body.kids .hero::after { background: radial-gradient(ellipse at center, rgba(61,20,64,.30) 0%, rgba(61,20,64,.62) 75%), linear-gradient(to bottom, rgba(61,20,64,0) 65%, var(--bg) 100%); }
+body.kids .hero .lead { color: #fde9f4; }
+body.kids .hero .claim { color: #fff8fc; }
+body.kids .kicker, body.kids .hero .note, body.kids .scroll-hint { color: #f8d7ea; }
+body.kids .btn { background: var(--accent); color: #fff; }
+body.kids .btn:hover, body.kids .btn:focus-visible { background: #d8449a; }
+body.kids .btn.ghost { background: transparent; color: var(--text); box-shadow: inset 0 0 0 1px var(--line); }
+body.kids .book-text p, body.kids .sample p, body.kids .author p, body.kids .friend p, body.kids .gallery-note { color: #5a2f58; }
+body.kids .book-text .question, body.kids .kids-claim { color: var(--text) !important; }
+body.kids .book-cover { box-shadow: 0 30px 60px rgba(120, 30, 100, .35); }
+body.kids .facts strong { color: var(--text); }
+body.kids .friend { background: var(--bg-3); box-shadow: 0 10px 30px rgba(150, 40, 120, .10); }
+body.kids .gallery figure { background: var(--bg-3); box-shadow: 0 10px 30px rgba(150, 40, 120, .12); }
+body.kids .fade-out::after { background: linear-gradient(to bottom, rgba(251,229,241,0), var(--bg)); }
+body.kids .soon { color: var(--accent-dark); border-color: rgba(194, 40, 127, .35); }
+body.kids .author a { color: var(--accent-dark); }
+body.kids .site-footer { background: var(--plum); color: #f3d3ea; border-top: 0; }
+body.kids .site-footer a:hover { color: #ffb3dd; }
+/* Kinder-Hero: Anna und Lucy links im Bild, Schrift rechts */
+.hero-media .kids-hero { object-position: 30% center; }
+@media (min-width: 901px) {
+  .kids-hero-section { place-items: center end; }
+  .kids-hero-section .hero-inner { max-width: 640px; margin-right: 4vw; }
+  body.kids .kids-hero-section::after { background: linear-gradient(to right, rgba(61,20,64,0) 25%, rgba(61,20,64,.55) 60%, rgba(61,20,64,.7) 100%), linear-gradient(to bottom, rgba(61,20,64,.15) 0%, rgba(61,20,64,0) 30%, rgba(61,20,64,0) 70%, var(--bg) 100%); }
+}
